@@ -1,0 +1,151 @@
+{
+  "country": "Uzbekistan",
+  "unit": "people",
+  "source": "Mock dataset for frontend test task; approximate values for UI/API demonstration.",
+  "data": [
+    {
+      "year": 1991,
+      "population": 20700000
+    },
+    {
+      "year": 1992,
+      "population": 21250000
+    },
+    {
+      "year": 1993,
+      "population": 21800000
+    },
+    {
+      "year": 1994,
+      "population": 22350000
+    },
+    {
+      "year": 1995,
+      "population": 22900000
+    },
+    {
+      "year": 1996,
+      "population": 23260000
+    },
+    {
+      "year": 1997,
+      "population": 23620000
+    },
+    {
+      "year": 1998,
+      "population": 23980000
+    },
+    {
+      "year": 1999,
+      "population": 24340000
+    },
+    {
+      "year": 2000,
+      "population": 24700000
+    },
+    {
+      "year": 2001,
+      "population": 24960000
+    },
+    {
+      "year": 2002,
+      "population": 25220000
+    },
+    {
+      "year": 2003,
+      "population": 25480000
+    },
+    {
+      "year": 2004,
+      "population": 25740000
+    },
+    {
+      "year": 2005,
+      "population": 26000000
+    },
+    {
+      "year": 2006,
+      "population": 26400000
+    },
+    {
+      "year": 2007,
+      "population": 26800000
+    },
+    {
+      "year": 2008,
+      "population": 27200000
+    },
+    {
+      "year": 2009,
+      "population": 27600000
+    },
+    {
+      "year": 2010,
+      "population": 28000000
+    },
+    {
+      "year": 2011,
+      "population": 28660000
+    },
+    {
+      "year": 2012,
+      "population": 29320000
+    },
+    {
+      "year": 2013,
+      "population": 29980000
+    },
+    {
+      "year": 2014,
+      "population": 30640000
+    },
+    {
+      "year": 2015,
+      "population": 31300000
+    },
+    {
+      "year": 2016,
+      "population": 31820000
+    },
+    {
+      "year": 2017,
+      "population": 32340000
+    },
+    {
+      "year": 2018,
+      "population": 32860000
+    },
+    {
+      "year": 2019,
+      "population": 33380000
+    },
+    {
+      "year": 2020,
+      "population": 33900000
+    },
+    {
+      "year": 2021,
+      "population": 34580000
+    },
+    {
+      "year": 2022,
+      "population": 35260000
+    },
+    {
+      "year": 2023,
+      "population": 35940000
+    },
+    {
+      "year": 2024,
+      "population": 36620000
+    },
+    {
+      "year": 2025,
+      "population": 37300000
+    },
+    {
+      "year": 2026,
+      "population": 37800000
+    }
+  ]
+}
